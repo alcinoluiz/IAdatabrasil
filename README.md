@@ -1,0 +1,87 @@
+# Como o Brasil vê a IA — BRASIL_IA_SURVEY_2025
+
+> Visualização interativa dos principais achados de pesquisas internacionais sobre percepção, confiança, uso e expectativas dos brasileiros em relação à Inteligência Artificial.
+
+**Demo (GitHub Pages):** `https://alcinoluiz.github.io/IAdatabrasil/`
+
+![Status](https://img.shields.io/badge/status-online-009739)
+![Stack](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20JS-002776)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-FFDF00)
+
+---
+
+## Sobre
+
+Single-page estática que consolida e compara dados do **Brasil vs. média global** sobre IA. Design em estilo terminal/pixel-art com paleta inspirada nas cores do Brasil (`#009739` `#FFDF00` `#002776`), tipografia `Home Video` + `Space Mono`/`VT323` e animações CSS puras.
+
+### O que a página mostra (10 seções)
+
+| # | Seção | Destaque Brasil |
+|---|-------|-----------------|
+| 01 | **Benefício vs. Risco** | 58% acham que IA traz mais benefícios (linha 2022: 57% → 2025: 58%) |
+| 02 | **Conhecimento** | 66% bom entendimento do que é IA / 56% sabem quais produtos usam IA |
+| 03 | **Impacto na vida** | 53% mudaram profundamente (3-5 anos) / 58% esperam mudar nos próximos 3-5 anos |
+| 04 | **Confiança** | 54% confiam que IA não tem viés / 47% confiam na proteção de dados |
+| 05 | **Sentimento** | 57% animados / 46% nervosos (menos ansiedade que a média global) |
+| 06 | **Expectativas** | Onde IA vai melhorar: tempo p/ tarefas 51%, entretenimento 50%, saúde 43% |
+| 07 | **Trabalho** | 75% usam IA no trabalho (+17 p.p. vs global 58%) / 60% confiam |
+| 08 | **Prioridade** | 62% priorizam avanço científico vs 38% proteger empregos via regulação |
+| 09 | **Governança** | 48% confiam que governo regula IA de forma responsável; confiança em UE 26% / EUA 35% |
+| 10 | **Maturidade organizacional** | ~70% percebem estratégia, alfabetização e governança de IA nas organizações |
+
+---
+
+## Fontes
+
+- **Ipsos AI Monitor 2022–2025** (30 países, n=1.000 no Brasil, 16–74 anos, online)
+- **Ipsos / Google 2026** — recorte Brasil vs Global
+- **Univ. Melbourne & KPMG 2025** — Trust in AI at Work
+
+> Amostra Brasil e países emergentes: mais urbana, escolarizada e conectada — reflete o segmento conectado, não a população total. Dados ponderados por gênero, idade, região e educação. Média global = média aritmética simples dos países participantes.
+
+---
+
+## Stack
+
+- `index.html` único — sem build, sem dependências
+- CSS puro com `custom properties`, `grid`, `backdrop-filter` e animações `@keyframes`
+- JS vanilla (~30 linhas) para `IntersectionObserver` (reveal) e barras de emoção
+- Fontes: [Home Video](https://www.1001fonts.com/home-video-font.html) (Regular/Bold) + Google Fonts `VT323` / `Space Mono`
+
+## Estrutura
+
+```
+.
+├── index.html              # página completa
+├── HomeVideo-Regular.ttf   # fonte pixel (fallback)
+├── HomeVideo-Bold.ttf
+├── HomeVideo-Regular.otf
+├── HomeVideo-Bold.otf
+└── README.md
+```
+
+## Rodar localmente
+
+```bash
+git clone git@github.com:alcinoluiz/IAdatabrasil.git
+cd IAdatabrasil
+# apenas abra o arquivo — não precisa de servidor
+xdg-open index.html
+# ou
+python -m http.server 8000
+```
+
+## Publicar no GitHub Pages
+
+1. Push para `main` (já configurado)
+2. Em **Settings → Pages** selecione **Deploy from a branch** → `main` / `/ (root)` → Save
+3. Aguarde ~1 min e acesse `https://alcinoluiz.github.io/IAdatabrasil/`
+
+## Licença
+
+Código da página: **MIT**.  
+Fonte *Home Video* distribuída sob EULA da 1001Fonts — ver `1001fonts-home-video-eula.txt` no repositório de origem. Uso pessoal/comercial conforme licença da fonte.
+
+---
+
+Desenvolvido por [alce](https://github.com/alcinoluiz) · Dados: Ipsos/Google · 2025–2026
